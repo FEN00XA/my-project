@@ -1,0 +1,5 @@
+# Python / common
+__pycache__/
+*.py[cod]
+venv/
+.env
